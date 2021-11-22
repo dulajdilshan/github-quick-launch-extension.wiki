@@ -19,3 +19,6 @@ Welcome to the github-quick-launcher-extension wiki!
 5. Click "Open"
 
 ![](https://i.stack.imgur.com/96nIV.gif)
+
+# Notes
+**Chrome extension with developer mode will not disappear after reloading the chrome. But in firefox, it will disappear after reloading the firefox browser**
